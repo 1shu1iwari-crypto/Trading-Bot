@@ -1,0 +1,1 @@
+2026-05-08 14:27:47 | ERROR | trading_bot | Validation error: API credentials are required. Set BINANCE_API_KEY and BINANCE_API_SECRET or pass --api-key and --api-secret.
